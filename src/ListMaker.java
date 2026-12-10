@@ -98,7 +98,7 @@ public class ListMaker {
     private static boolean quitProgram(Scanner in) {
         return SafeInput.getYNConfirm(in, "Are you sure you want to quit?");
     }
-    
+
 
     private static void displayListAndMenu(ArrayList<String> list) {
         printList(list);
